@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../css/cart.css">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <title>Cart</title>
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="">MoniJuni Store</a>
+                </div>
+                <div class="menu">
+                    <nav id="menuItem">
+                        <a href="./index.html">Home</a>
+                        <a href="./products.html">Product</a>
+                        <a href="./about.html">About</a>
+                        <a href="./contact.html">Contact</a>
+                    </nav>
+                    <a href="./cart.html">
+                        <span class="shopping-icon material-symbols-outlined">
+                            shopping_bag
+                        </span>
+                    </a>
+                    <button id="btnToggle">
+                        <span class="material-symbols-outlined">
+                            menu
+                        </span>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+        <nav id="mobile-navbr">
+            <a href="./index.html">Home</a>
+            <a href="./products.html">Product</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+        <div class="small-container cart-page">
+            <table>
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="info">
+                            <img src="https://images.unsplash.com/photo-1617043983671-adaadcaa2460?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjR8fHdhdGNofGVufDB8fDB8fHww" alt="watch1">
+                        </div>
+                        <div>
+                            <p>MJ108</p>
+                            <small>Price $47.00</small>
+                            <br>
+                            <a href="">Remove</a>
+                        </div>
+                    </td>
+                    <td>
+                        <input type="number">
+                    </td>
+                    <td>
+                        $47.00
+                    </td>
+
+                    
+                </tr>
+                <tr>
+                     <td>
+                        <div class="info">
+                            <img src="https://images.unsplash.com/photo-1639006570490-79c0c53f1080?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHdhdGNofGVufDB8fDB8fHww" alt="watch1">
+                        </div>
+                        <div>
+                            <p>MJ109</p>
+                            <small>Price $42.00</small>
+                            <br>
+                            <a href="">Remove</a>
+                        </div>
+                    </td>
+                    <td>
+                        <input type="number">
+                    </td>
+                    <td>
+                        $42.00
+                    </td>
+                </tr>
+                   <tr>
+                     <td>
+                        <div class="info">
+                            <img src="https://images.unsplash.com/photo-1451859757691-f318d641ab4d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTMwfHx3YXRjaHxlbnwwfHwwfHx8MA%3D%3D" alt="watch1">
+                        </div>
+                        <div>
+                            <p>MJ110</p>
+                            <small>Price $41.00</small>
+                            <br>
+                            <a href="">Remove</a>
+                        </div>
+                    </td>
+                    <td>
+                        <input type="number">
+                    </td>
+                    <td>
+                        $41.00
+                    </td>
+                </tr>
+
+            </table>
+
+            <div class="total-price">
+                <table>
+                    <tr>
+                        <td>Subtotal</td>
+                        <td>$130.00</td>
+                    </tr>
+                    <tr>
+                        <td>Tax</td>
+                        <td>$30.00</td>
+                    </tr>
+                    <tr>
+                        <td>Total</td>
+                        <td>$160.00</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+      <!--Footer-->
+    <div class="footer">
+        <p class="copyright">Copyright @2026 -MoniJuni Store</p>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

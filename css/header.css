@@ -1,0 +1,91 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(193, 191, 189);
+
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    max-width: 1300px;
+   
+    margin: auto;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.menu nav{
+    display: flex;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+}
+.menu nav a{
+    color: #555;
+}
+.menu nav a:hover{
+    color: #fc523b;
+}
+.navbar .logo a{
+    color: #fc523b;
+    font-size: 20px;
+}
+.shopping-icon{
+    font-size: 30px;
+    color: #555;
+}
+#btnToggle{
+    display: none;
+}
+#mobile-navbr{
+    display: none;
+ }
+@media screen and (max-width: 700px){
+    #btnToggle{
+        display: block;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+    #btnToggle .material-symbols-outlined{
+        font-size: 40px;
+        color: #555;
+    }
+    #menuItem{
+        display: none;
+    }
+    #mobile-navbr{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #202124;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+    #mobile-navbr.active{
+        max-height: 220px;
+    }
+    #mobile-navbr a{
+        color: white;
+        padding: 8px;
+    }
+}
